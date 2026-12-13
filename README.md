@@ -11,8 +11,8 @@ Data structures:Stack, Queue, Linked List and BST
 
 | Mohamed Mahmoud Abdelbaqy (Team Leader) | 200072144 | K2 |Stack,Report|
 | Muhab Maher Rashad yunus | 200067839 | K2 |Linked List,README file|
-| kareem wessam Mohamed | 200067632 | K2 |Queue|
-| Mohamed wessam Mohamed | 200067660| K2 |Main function|
+| kareem wissam Mohamed | 200067660 | K2 |Queue|
+| Mohamed wissam Mohamed | 200067632| K2 |Main function|
 | Mohamed Ashraf Ahmed | 200079681 | K2 |BST,Testing|
 | Basel Bahaa Eldin | 200067004 | K2 |Sorting|
 
