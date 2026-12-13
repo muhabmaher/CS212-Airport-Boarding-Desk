@@ -1,0 +1,449 @@
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Queue is Empty
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Queue is Empty
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter record ID: Enter flight number: Enter destination: Enter gate (like A3): Enter departure slot (hour 0-23): Flight added
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter boarding pass ID: Enter passenger name: Enter flight number: Enter seat (like 12A): Boarding pass added
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter boarding pass ID: Enter passenger name: Enter flight number: Enter seat (like 12A): Boarding pass added
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter boarding pass ID: Enter passenger name: Enter flight number: Enter seat (like 12A): Boarding pass added
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter boarding pass ID: Enter passenger name: Enter flight number: Enter seat (like 12A): Boarding pass added
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter boarding pass ID: Enter passenger name: Enter flight number: Enter seat (like 12A): Boarding pass added
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter boarding pass ID: Enter passenger name: Enter flight number: Enter seat (like 12A): Boarding pass added
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter boarding pass ID: Enter passenger name: Enter flight number: Enter seat (like 12A): Boarding pass added
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter boarding pass ID: Boarding pass not found
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter boarding pass ID: Passenger added to the queue
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter boarding pass ID: Passenger is already waiting
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter boarding pass ID: Passenger added to the queue
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter boarding pass ID: Passenger added to the queue
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter boarding pass ID: Passenger added to the queue
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter boarding pass ID: Passenger added to the queue
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter boarding pass ID: Queue is Full
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Front -> 1 2 3 4 5 <- Rear
+Waiting passengers: 5 of 5
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter boarding pass ID: Passenger is waiting in the queue, cannot delete
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Now boarding:
+  ID: 1  Passenger: P1  Flight: MS100  Seat: 1A
+  Record: 1  Flight: MS100  To: Dubai  Gate: A1  Slot: 9
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Now boarding:
+  ID: 2  Passenger: P2  Flight: MS100  Seat: 2A
+  Record: 1  Flight: MS100  To: Dubai  Gate: A1  Slot: 9
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter boarding pass ID: Passenger added to the queue
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Front -> 3 4 5 6 <- Rear
+Waiting passengers: 4 of 5
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Enter boarding pass ID: Passenger already boarded
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Now boarding:
+  ID: 3  Passenger: P3  Flight: MS100  Seat: 3A
+  Record: 1  Flight: MS100  To: Dubai  Gate: A1  Slot: 9
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Front -> 4 5 6 <- Rear
+Waiting passengers: 3 of 5
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Boarding passes: 7
+Boarded: 3
+Flights: 1
+Waiting: 3
+Corrections in history: 3
+Next passenger: 4
+
+	===========> Airport Boarding Desk <===========
+                                                   
+Passengers  : 1-Add  2-Search  3-Update  4-Delete  5-Display
+=========================================================== 
+Flights : 6-Add  7-Delete  8-Search  9-Display
+          10-Sort by slot  11-Search by slot
+=========================================================== 
+Queue   : 12-Passenger arrived  13-Board next  14-Display
+          15-Cancel boarding
+=========================================================== 
+History : 16-Undo  17-Display
+18-Summary  0-Exit
+=========================================================== 
+Enter your choice: Goodbye

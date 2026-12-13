@@ -1,0 +1,25 @@
+Course: CS212 - Data Structures
+Project Title: Airport Boarding Desk
+Project Number: 33
+Registered Practical Section: K2
+Team ID / Number: 33
+
+Student Name: Muhab Maher Rashad Yunus
+Student University ID: 200067839
+
+Team Members:
+Mohamed Mahmoud abdelbaky - 200072144
+Muhab Maher Rashad - 200067839
+Kareem Wissam Mohamed - 200067660
+Mohamed Wissam Mohamed - 200067632
+Mohamed Ashraf Ahmed - 200079681
+Basel Bahaa Eldin - 200067004
+
+
+Assigned responsibility: Linked List & README File
+Relevant files: Airport_Boarding_Desk.cpp (linked list section)
+Relevant functions: insertFlight; searchFlight; searchByFlightNo; gateSlotTaken; deleteFlight; printFlight; displayFlights; findFlight
+Assigned testing: List insertion, search and deletion
+Confirmed actual contribution: Contributed to the flight schedule linked list.
+
+Project URL: https://github.com/muhabmaher/CS212-Airport-Boarding-Desk.git

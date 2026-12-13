@@ -1,0 +1,24 @@
+Course: CS212 - Data Structures
+Project Title: Airport Boarding Desk
+Project Number: 33
+Registered Practical Section: K2
+Team ID / Number: 33
+
+Student Name: Kareem Wissam Mohamed
+Student University ID: 200067660
+
+Team Members:
+Mohamed Mahmoud abdelbaky - 200072144
+Muhab Maher Rashad - 200067839
+Kareem Wissam Mohamed - 200067660
+Mohamed Wissam Mohamed -200067632
+Mohamed Ashraf Ahmed - 200079681
+Basel Bahaa Eldin - 200067004
+
+Assigned responsibility: Queue 
+Relevant files: Airport_Boarding_Desk.cpp (queue section)
+Relevant functions: enqueue; dequeue; peek; enqueueFront; isQueueEmpty; isQueueFull; queueSize; inQueue; displayQueue; passengerArrived; boardNext; cancelBoarding
+Assigned testing: FIFO, full queue and circular wraparound
+Confirmed actual contribution: Contributed to the queue and boarding workflow.
+
+Project URL: https://github.com/KareemWissam6/CS212-Airport-Boarding-Desk.git

@@ -1,0 +1,24 @@
+Course: CS212 - Data Structures
+Project Title: Airport Boarding Desk
+Project Number: 33
+Registered Practical Section: K2
+Team ID / Number: 33
+
+Student Name: Mohamed Ashraf Ahmed
+Student University ID: 200079681
+
+Team Members:
+Mohamed Mahmoud abdelbaky - 200072144
+Muhab Maher Rashad - 200067839
+Kareem Wissam Mohamed - 200067660
+Mohamed Wissam Mohamed - 200067632
+Mohamed Ashraf Ahmed - 200079681
+Basel Bahaa Eldin - 200067004
+
+Assigned responsibility: BST & Testing 
+Relevant files: Airport_Boarding_Desk.cpp (binary search tree section)
+Relevant functions: insertPass; searchPass; deletePass; findMinPass; inorderPass; preorderPass; postorderPass; addPass; findPass; updatePass; removePass; displayPasses
+Assigned testing: BST insert, search, update, delete (3 cases) and traversals
+Confirmed actual contribution: contributed to the boarding pass BST.
+
+Project URL: [INSERT FINAL GITHUB OR ONEDRIVE LINK HERE]

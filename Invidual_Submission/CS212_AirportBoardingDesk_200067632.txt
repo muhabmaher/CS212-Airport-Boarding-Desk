@@ -1,0 +1,25 @@
+Course: CS212 - Data Structures
+Project Title: Airport Boarding Desk
+Project Number: 33
+Registered Practical Section: K2
+Team ID / Number: 33
+
+Student Name: Mohamed Wissam Mohamed
+Student University ID: 200067632
+
+Team Members:
+Mohamed Mahmoud abdelbaky - 200072144
+Muhab Maher Rashad - 200067839
+Kareem Wissam Mohamed -  200067660
+Mohamed Wissam Mohamed - 200067632
+Mohamed Ashraf Ahmed - 200079681
+Basel Bahaa Eldin - 200067004
+
+
+Assigned responsibility: Main Function
+Relevant files: Airport_Boarding_Desk.cpp (input validation and main), README.md
+Relevant functions: main (menu); readNumber; readWord; validSeat; fixName; upperCase; addFlight; removeFlight; summary
+Assigned testing: Menu, invalid input and full workflow scenario
+Confirmed actual contribution: Contributed to integration, the main menu and documentation.
+
+Project URL: https://github.com/MohamedWissam/CS212-Airport-Boarding-Desk
