@@ -21,4 +21,4 @@ Relevant functions: insertPass; searchPass; deletePass; findMinPass; inorderPass
 Assigned testing: BST insert, search, update, delete (3 cases) and traversals
 Confirmed actual contribution: contributed to the boarding pass BST.
 
-Project URL: [INSERT FINAL GITHUB OR ONEDRIVE LINK HERE]
+Project URL: https://github.com/RA3Dcipher/CS212-Airport-Boarding-Desk.git
